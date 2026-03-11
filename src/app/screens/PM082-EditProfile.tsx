@@ -121,7 +121,7 @@ export default function EditProfile({ onSave, onBack }: EditProfileProps) {
         <div className="mt-6">
           <Button 
             onClick={handleSave}
-            className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+            className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
           >
             Save Changes
           </Button>

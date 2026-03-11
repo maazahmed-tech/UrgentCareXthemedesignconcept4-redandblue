@@ -104,7 +104,7 @@ export default function ROSEyes({ onContinue, onBack, initialData }: ROSEyesProp
       <div className="bg-white border-t border-[#E5E7EB] p-4">
         <Button 
           onClick={handleContinue}
-          className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+          className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
         >
           Continue
         </Button>

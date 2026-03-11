@@ -151,13 +151,13 @@ export default function ChronicConditions({ onContinue, onSkip, onBack, initialD
           <Button 
             onClick={onSkip}
             variant="outline"
-            className="flex-1 h-[52px] border-[#E5E7EB] text-[#1F2937] rounded-xl text-base font-medium hover:bg-[#F3F4F6]"
+            className="flex-1 h-[52px] border-[#d72638] text-[#d72638] rounded-xl text-base font-medium hover:bg-[#FEF2F2]"
           >
             Skip
           </Button>
-          <Button 
+          <Button
             onClick={handleContinue}
-            className="flex-1 h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+            className="flex-1 h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
           >
             Continue
           </Button>

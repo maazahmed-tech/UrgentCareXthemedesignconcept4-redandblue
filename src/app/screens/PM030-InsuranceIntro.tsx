@@ -88,7 +88,7 @@ export default function InsuranceIntro({ onAddInsurance, onNoInsurance, onBack }
       <div className="bg-white border-t border-[#E5E7EB] p-4 space-y-3">
         <Button 
           onClick={onAddInsurance}
-          className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+          className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
         >
           Add Insurance
         </Button>

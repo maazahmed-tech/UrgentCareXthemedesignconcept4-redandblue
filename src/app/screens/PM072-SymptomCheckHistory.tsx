@@ -49,19 +49,19 @@ export default function SymptomCheckHistory({
     switch (status) {
       case 'completed':
         return (
-          <span className="px-2 py-1 bg-[#1E3A8A] text-white text-xs rounded-full">
+          <span className="px-2 py-1 bg-[#d72638] text-white text-xs rounded-full">
             Completed
           </span>
         );
       case 'in-progress':
         return (
-          <span className="px-2 py-1 bg-[#1E3A8A]/70 text-white text-xs rounded-full">
+          <span className="px-2 py-1 bg-[#d72638]/70 text-white text-xs rounded-full">
             In Progress
           </span>
         );
       case 'abandoned':
         return (
-          <span className="px-2 py-1 bg-[#1E3A8A]/40 text-white text-xs rounded-full">
+          <span className="px-2 py-1 bg-[#d72638]/40 text-white text-xs rounded-full">
             Abandoned
           </span>
         );
@@ -87,7 +87,7 @@ export default function SymptomCheckHistory({
   return (
     <div className="flex flex-col h-full bg-white">
       {/* Header */}
-      <div className="bg-[#1E3A8A] flex items-center px-4 py-4">
+      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] flex items-center px-4 py-4">
         <button onClick={onBack} className="p-2">
           <ArrowLeft className="w-6 h-6 text-white" />
         </button>
@@ -142,7 +142,7 @@ export default function SymptomCheckHistory({
                   <Button
                     onClick={() => onViewTranscript(session.sessionId)}
                     variant="outline"
-                    className="flex-1 h-[40px] border-[#1E3A8A] text-[#1E3A8A] rounded-lg text-sm font-medium hover:bg-[#1E3A8A]/5"
+                    className="flex-1 h-[40px] border-[#d72638] text-[#d72638] rounded-lg text-sm font-medium hover:bg-[#d72638]/5"
                   >
                     <Eye className="w-4 h-4 mr-2" />
                     View
@@ -151,7 +151,7 @@ export default function SymptomCheckHistory({
                   {session.status === 'in-progress' && (
                     <Button
                       onClick={() => onResumeSession(session.sessionId)}
-                      className="flex-1 h-[40px] bg-[#1E3A8A] text-white rounded-lg text-sm font-medium hover:bg-[#1E40AF]"
+                      className="flex-1 h-[40px] bg-[#d72638] text-white rounded-lg text-sm font-medium hover:bg-[#B91C2E]"
                     >
                       <MessageSquare className="w-4 h-4 mr-2" />
                       Resume

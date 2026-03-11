@@ -18,6 +18,12 @@
   --error-red: #EF4444;
   --inactive-gray: #9CA3AF;
 
+  /* Brand Red Palette */
+  --brand-red: #d72638;
+  --brand-red-hover: #B91C2E;
+  --brand-red-light: #FEF2F2;
+  --brand-red-muted: #FECACA;
+
   /* Base theme colors */
   --background: #ffffff;
   --foreground: #1F2937;
@@ -116,6 +122,10 @@
   --color-input: var(--input);
   --color-input-background: var(--input-background);
   --color-switch-background: var(--switch-background);
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-hover: var(--brand-red-hover);
+  --color-brand-red-light: var(--brand-red-light);
+  --color-brand-red-muted: var(--brand-red-muted);
   --color-ring: var(--ring);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);

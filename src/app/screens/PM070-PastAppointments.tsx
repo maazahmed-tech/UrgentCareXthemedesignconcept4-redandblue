@@ -84,7 +84,7 @@ export default function PastAppointments({ onViewDetails, onBack }: PastAppointm
   return (
     <div className="flex flex-col h-full bg-[#F8F9FA]">
       {/* Header */}
-      <div className="bg-[#1E3A8A] flex items-center justify-between px-4 py-4">
+      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] flex items-center justify-between px-4 py-4">
         <div className="flex items-center gap-2">
           <button onClick={onBack} className="p-2">
             <ArrowLeft className="w-5 h-5 text-white" />
@@ -105,7 +105,7 @@ export default function PastAppointments({ onViewDetails, onBack }: PastAppointm
               onClick={() => setFilterPeriod(f.value)}
               className={`px-4 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
                 filterPeriod === f.value
-                  ? 'bg-[#1E3A8A] text-white'
+                  ? 'bg-[#d72638] text-white'
                   : 'bg-[#F3F4F6] text-[#6B7280] hover:bg-[#E5E7EB] border border-[#E5E7EB]'
               }`}
             >

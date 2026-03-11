@@ -134,12 +134,12 @@ export default function Settings({ onNavigate, onLogout, onBack, onNavigateHome,
         {
           label: 'Help & Support',
           action: () => onNavigate('help-support'),
-          color: '#1E3A8A',
+          color: '#d72638',
           bg: '#EFF6FF',
           border: '#DBEAFE',
           icon: (
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <circle cx="12" cy="12" r="9" fill="#1E3A8A" />
+              <circle cx="12" cy="12" r="9" fill="#d72638" />
               <path d="M9 9C9 7.34315 10.3431 6 12 6C13.6569 6 15 7.34315 15 9C15 10.3062 14.1652 11.4175 13 11.8293V13" stroke="white" strokeWidth="1.8" strokeLinecap="round" />
               <circle cx="12" cy="16" r="1" fill="white" />
             </svg>
@@ -165,7 +165,7 @@ export default function Settings({ onNavigate, onLogout, onBack, onNavigateHome,
   return (
     <div className="flex flex-col h-full bg-[#F8F9FA]">
       {/* Header */}
-      <div className="bg-[#1E3A8A] flex items-center px-4 py-4">
+      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] flex items-center px-4 py-4">
         <button onClick={onBack} className="p-2">
           <ArrowLeft className="w-5 h-5 text-white" />
         </button>
@@ -178,7 +178,7 @@ export default function Settings({ onNavigate, onLogout, onBack, onNavigateHome,
         <div className="bg-white mx-4 mt-4 rounded-2xl border border-[#E5E7EB] overflow-hidden" style={{ boxShadow: '0 1px 3px rgba(0,0,0,0.04)' }}>
           <div className="p-5">
             <div className="flex items-center gap-4 mb-5">
-              <div className="w-16 h-16 bg-[#1E3A8A] rounded-2xl flex items-center justify-center text-white text-xl font-bold ring-2 ring-[#1E3A8A]/20">
+              <div className="w-16 h-16 bg-gradient-to-br from-[#1E3A8A] to-[#d72638] rounded-2xl flex items-center justify-center text-white text-xl font-bold ring-2 ring-[#d72638]/20">
                 JS
               </div>
               <div className="flex-1">
@@ -305,8 +305,8 @@ export default function Settings({ onNavigate, onLogout, onBack, onNavigateHome,
                   onClick={() => handleLanguageSelect(lang.name)}
                   className={`w-full flex items-center justify-between p-4 rounded-xl border-2 transition-all ${
                     selectedLanguage === lang.name
-                      ? 'border-[#1E3A8A] bg-[#EFF6FF]'
-                      : 'border-[#E5E7EB] hover:border-[#1E3A8A]/30'
+                      ? 'border-[#d72638] bg-[#EFF6FF]'
+                      : 'border-[#E5E7EB] hover:border-[#d72638]/30'
                   }`}
                 >
                   <div className="flex flex-col items-start">
@@ -314,7 +314,7 @@ export default function Settings({ onNavigate, onLogout, onBack, onNavigateHome,
                     <span className="text-sm text-[#6B7280]">{lang.nativeName}</span>
                   </div>
                   {selectedLanguage === lang.name && (
-                    <div className="w-6 h-6 bg-[#1E3A8A] rounded-full flex items-center justify-center">
+                    <div className="w-6 h-6 bg-[#d72638] rounded-full flex items-center justify-center">
                       <Check className="w-4 h-4 text-white" />
                     </div>
                   )}
@@ -332,7 +332,7 @@ export default function Settings({ onNavigate, onLogout, onBack, onNavigateHome,
               </Button>
               <Button
                 onClick={handleConfirmLanguage}
-                className="flex-1 h-[48px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+                className="flex-1 h-[48px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
               >
                 Continue
               </Button>
@@ -374,7 +374,7 @@ export default function Settings({ onNavigate, onLogout, onBack, onNavigateHome,
               </Button>
               <Button
                 onClick={handleFinalConfirm}
-                className="flex-1 h-[48px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+                className="flex-1 h-[48px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
               >
                 Confirm
               </Button>

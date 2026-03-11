@@ -133,7 +133,7 @@ export default function ProviderFeedback({
           <Button 
             onClick={handleSubmit}
             disabled={rating === 0}
-            className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] disabled:opacity-50 disabled:cursor-not-allowed"
+            className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed"
           >
             Submit Feedback
           </Button>

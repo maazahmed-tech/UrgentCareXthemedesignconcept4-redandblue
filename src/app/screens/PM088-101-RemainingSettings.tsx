@@ -136,7 +136,7 @@ export function ContactSupport({ onBack }: { onBack: () => void }) {
           placeholder="Describe your issue..."
           className="w-full h-32 px-4 py-3 border border-[#E5E7EB] rounded-xl text-base resize-none focus:outline-none focus:border-[#1E3A8A]"
         />
-        <Button className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] mt-4">
+        <Button className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 mt-4">
           Send Message
         </Button>
       </div>

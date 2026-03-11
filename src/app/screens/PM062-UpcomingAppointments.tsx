@@ -143,7 +143,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
   const getStatusColor = (status: string) => {
     switch (status) {
       case 'confirmed': return 'bg-[#1E3A8A]';
-      case 'pending': return 'bg-[#1E3A8A]/60';
+      case 'pending': return 'bg-[#d72638]';
       case 'completed': return 'bg-[#1E3A8A]';
       case 'cancelled': return 'bg-[#EF4444]';
       default: return 'bg-[#1E3A8A]';
@@ -195,7 +195,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
   return (
     <div className="flex flex-col h-full bg-white">
       {/* Header */}
-      <div className="bg-[#1E3A8A] flex items-center justify-between px-4 py-4">
+      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] flex items-center justify-between px-4 py-4">
         <button onClick={onBack} className="p-2">
           <ArrowLeft className="w-6 h-6 text-white" />
         </button>
@@ -209,7 +209,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
           onClick={() => setFilter('all')}
           className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors ${
             filter === 'all'
-              ? 'bg-[#1E3A8A] text-white'
+              ? 'bg-[#d72638] text-white'
               : 'bg-[#F3F4F6] text-[#6B7280] hover:bg-[#E5E7EB]'
           }`}
         >
@@ -219,7 +219,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
           onClick={() => setFilter('pending')}
           className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors ${
             filter === 'pending'
-              ? 'bg-[#1E3A8A] text-white'
+              ? 'bg-[#d72638] text-white'
               : 'bg-[#F3F4F6] text-[#6B7280] hover:bg-[#E5E7EB]'
           }`}
         >
@@ -229,7 +229,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
           onClick={() => setFilter('confirmed')}
           className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors ${
             filter === 'confirmed'
-              ? 'bg-[#1E3A8A] text-white'
+              ? 'bg-[#d72638] text-white'
               : 'bg-[#F3F4F6] text-[#6B7280] hover:bg-[#E5E7EB]'
           }`}
         >
@@ -239,7 +239,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
           onClick={() => setFilter('completed')}
           className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors ${
             filter === 'completed'
-              ? 'bg-[#1E3A8A] text-white'
+              ? 'bg-[#d72638] text-white'
               : 'bg-[#F3F4F6] text-[#6B7280] hover:bg-[#E5E7EB]'
           }`}
         >
@@ -323,7 +323,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
                   <div className="mt-4 pt-4 border-t border-[#E5E7EB]">
                     <button
                       onClick={(e) => handleCompleteROS(e, appointment.id)}
-                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#1E3A8A] text-white rounded-xl text-sm font-medium hover:bg-[#1E40AF] transition-colors"
+                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#d72638] text-white rounded-xl text-sm font-medium hover:bg-[#B91C2E] transition-colors"
                     >
                       <ClipboardList className="w-4 h-4" />
                       Complete ROS
@@ -335,7 +335,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
                   <div className="mt-4 pt-4 border-t border-[#E5E7EB]">
                     <button
                       onClick={(e) => handleMarkComplete(e, appointment.id)}
-                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#1E3A8A] text-white rounded-xl text-sm font-medium hover:bg-[#1E40AF] transition-colors"
+                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-sm font-medium hover:opacity-90 transition-colors"
                     >
                       <CheckCircle className="w-4 h-4" />
                       Mark as Complete
@@ -347,7 +347,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
                   <div className="mt-4 pt-4 border-t border-[#E5E7EB]">
                     <button
                       onClick={(e) => handleLeaveReview(e, appointment)}
-                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#1E3A8A] text-white rounded-xl text-sm font-medium hover:bg-[#1E40AF] transition-colors"
+                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#d72638] text-white rounded-xl text-sm font-medium hover:bg-[#B91C2E] transition-colors"
                     >
                       <MessageSquare className="w-4 h-4" />
                       Leave a Review
@@ -359,7 +359,7 @@ export default function UpcomingAppointments({ onViewDetails, onBack, initialFil
                   <div className="mt-4 pt-4 border-t border-[#E5E7EB]">
                     <button
                       onClick={(e) => handleRebook(e, appointment)}
-                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#1E3A8A] text-white rounded-xl text-sm font-medium hover:bg-[#1E40AF] transition-colors"
+                      className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-[#d72638] text-white rounded-xl text-sm font-medium hover:bg-[#B91C2E] transition-colors"
                     >
                       <Calendar className="w-4 h-4" />
                       Rebook Appointment

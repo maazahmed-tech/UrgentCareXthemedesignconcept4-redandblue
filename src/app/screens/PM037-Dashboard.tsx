@@ -76,16 +76,16 @@ export default function Dashboard({
   return (
     <div className="flex flex-col h-full bg-[#F3F4F6] relative">
       {/* Header with gradient */}
-      <div className="bg-[#1E3A8A] px-6 pt-8 pb-6 relative overflow-hidden">
+      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] px-6 pt-8 pb-6 relative overflow-hidden">
         {/* Decorative circles */}
-        <div className="absolute -top-10 -right-10 w-40 h-40 bg-[#1E3A8A]/5 rounded-full"></div>
-        <div className="absolute -bottom-8 -left-8 w-32 h-32 bg-[#1E3A8A]/5 rounded-full"></div>
+        <div className="absolute -top-10 -right-10 w-40 h-40 bg-white/5 rounded-full"></div>
+        <div className="absolute -bottom-8 -left-8 w-32 h-32 bg-white/5 rounded-full"></div>
 
         <div className={`flex items-center justify-between transition-all duration-700 ${mounted ? 'translate-y-0 opacity-100' : '-translate-y-4 opacity-0'}`}>
           <div className="flex items-center gap-3">
             {/* User Avatar with ring animation */}
             <div className="relative">
-              <div className="w-11 h-11 rounded-full bg-gradient-to-br from-[#1E3A8A] to-[#1E40AF] flex items-center justify-center ring-2 ring-[#93C5FD]/30 shadow-lg shadow-[#3B82F6]/20">
+              <div className="w-11 h-11 rounded-full bg-gradient-to-br from-[#1E3A8A] to-[#d72638] flex items-center justify-center ring-2 ring-[#93C5FD]/30 shadow-lg shadow-[#3B82F6]/20">
                 <span className="text-sm font-bold text-white">{userName.charAt(0)}</span>
               </div>
               <div className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-[#10B981] rounded-full border-2 border-[#1F2937]"></div>
@@ -100,9 +100,9 @@ export default function Dashboard({
               <path d="M13.73 21C13.5542 21.3031 13.3019 21.5547 12.9982 21.7295C12.6946 21.9044 12.3504 21.9965 12 21.9965C11.6496 21.9965 11.3054 21.9044 11.0018 21.7295C10.6982 21.5547 10.4458 21.3031 10.27 21" stroke="white" strokeOpacity="0.9" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
             <div className="absolute -top-1 -right-1 flex items-center justify-center">
-              <div className="absolute w-[20px] h-[20px] bg-[#EF4444] rounded-full animate-ping opacity-30"></div>
-              <div className="w-[18px] h-[18px] bg-white rounded-full ring-2 ring-[#1E3A8A] flex items-center justify-center relative">
-                <span className="text-[9px] font-bold text-[#1E3A8A]">3</span>
+              <div className="absolute w-[20px] h-[20px] bg-[#d72638] rounded-full animate-ping opacity-30"></div>
+              <div className="w-[18px] h-[18px] bg-white rounded-full ring-2 ring-[#d72638] flex items-center justify-center relative">
+                <span className="text-[9px] font-bold text-[#d72638]">3</span>
               </div>
             </div>
           </button>
@@ -118,10 +118,10 @@ export default function Dashboard({
           ></div>
 
           <div className="absolute top-0 right-0 bottom-0 w-full bg-[#F9FAFB] z-50 shadow-2xl animate-[slideInRight_0.3s_ease-out]">
-            <div className="bg-[#1E3A8A] px-6 py-4 flex items-center justify-between">
+            <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] px-6 py-4 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <h2 className="text-lg font-semibold text-white">Notifications</h2>
-                <div className="px-2 py-0.5 bg-[#1E3A8A] rounded-full">
+                <div className="px-2 py-0.5 bg-[#d72638] rounded-full">
                   <span className="text-[10px] font-bold text-white">{notifications.length}</span>
                 </div>
               </div>
@@ -185,7 +185,7 @@ export default function Dashboard({
       <div className="flex-1 px-5 py-5 overflow-y-auto pb-24">
         {/* Quick Actions Card — Hero style */}
         <div
-          className={`bg-gradient-to-br from-[#1E3A8A] to-[#1E40AF] rounded-2xl p-5 mb-5 shadow-lg shadow-[#1E3A8A]/20 relative overflow-hidden transition-all duration-700 ${mounted ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}
+          className={`bg-gradient-to-br from-[#1E3A8A] to-[#d72638] rounded-2xl p-5 mb-5 shadow-lg shadow-[#d72638]/20 relative overflow-hidden transition-all duration-700 ${mounted ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}
         >
           {/* Decorative elements */}
           <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-12 translate-x-12"></div>
@@ -212,11 +212,11 @@ export default function Dashboard({
           </div>
           <Button
             onClick={onStartSymptomCheck}
-            className="w-full h-[52px] bg-white text-[#1E3A8A] rounded-xl text-base font-semibold hover:bg-[#F8FAFC] shadow-lg active:scale-[0.98] transition-all relative overflow-hidden group"
+            className="w-full h-[52px] bg-white text-[#d72638] rounded-xl text-base font-semibold hover:bg-[#F8FAFC] shadow-lg active:scale-[0.98] transition-all relative overflow-hidden group"
           >
-            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1E3A8A]/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#d72638]/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="mr-2.5 relative">
-              <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0035 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" fill="#1E3A8A" />
+              <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0035 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" fill="#d72638" />
               <path d="M9.5 10.5H9.51M12.5 10.5H12.51M15.5 10.5H15.51" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
             </svg>
             <span className="relative">Find Care Now</span>
@@ -230,11 +230,11 @@ export default function Dashboard({
               <div className="w-1.5 h-5 rounded-full bg-gradient-to-b from-[#1E3A8A] to-[#1E40AF]"></div>
               <h3 className="text-[15px] font-bold text-[#1F2937]">Upcoming Appointments</h3>
             </div>
-            <button onClick={onViewAppointments} className="text-xs font-semibold text-[#2563EB] hover:text-[#1E40AF] active:scale-95 transition-all">See All</button>
+            <button onClick={onViewAppointments} className="text-xs font-semibold text-[#d72638] hover:text-[#B91C2E] active:scale-95 transition-all">See All</button>
           </div>
 
           <div className="bg-white rounded-2xl shadow-sm border border-[#E5E7EB] overflow-hidden hover:shadow-md transition-shadow">
-            <div className="border-l-4 border-[#1E3A8A] p-4">
+            <div className="border-l-4 border-[#d72638] p-4">
               <div className="flex items-start justify-between mb-3">
                 <div className="flex items-start gap-3 flex-1">
                   {/* Doctor Avatar — richer */}

@@ -71,7 +71,7 @@ function MapIllustration() {
       {/* Location pin 1 - Primary (you are here) */}
       <circle cx="125" cy="95" r="18" fill="#1E3A8A" opacity="0.15" />
       <circle cx="125" cy="95" r="10" fill="#1E3A8A" opacity="0.25" />
-      <circle cx="125" cy="95" r="5" fill="#1E3A8A" />
+      <circle cx="125" cy="95" r="5" fill="#d72638" />
 
       {/* Doctor pin 1 */}
       <g>
@@ -141,7 +141,7 @@ function CalendarIllustration() {
         <text key={d} x={58 + i * 20} y="132" textAnchor="middle" fill={d === 17 ? 'white' : '#374151'} fontSize="9" fontWeight={d === 17 ? 'bold' : 'normal'}>{d}</text>
       ))}
       {/* Selected date highlight */}
-      <circle cx={58 + 2 * 20} cy={129} r="10" fill="#1E3A8A" />
+      <circle cx={58 + 2 * 20} cy={129} r="10" fill="#d72638" />
       <text x={58 + 2 * 20} y="132" textAnchor="middle" fill="white" fontSize="9" fontWeight="bold">17</text>
 
       {/* Row 4 */}
@@ -296,7 +296,7 @@ export default function WelcomeCarousel({ onComplete, onSkip }: WelcomeCarouselP
               key={index}
               onClick={() => goToSlide(index)}
               className={`w-2 h-2 rounded-full transition-colors duration-200 ${
-                index === currentSlide ? 'bg-[#1E3A8A]' : 'bg-[#E5E7EB]'
+                index === currentSlide ? 'bg-[#d72638]' : 'bg-[#E5E7EB]'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />
@@ -319,7 +319,7 @@ export default function WelcomeCarousel({ onComplete, onSkip }: WelcomeCarouselP
           {/* Next / Get Started Button */}
           <Button
             onClick={goNext}
-            className="flex-1 h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+            className="flex-1 h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
           >
             {isLastSlide ? 'Get Started' : 'Next'}
           </Button>

@@ -37,7 +37,7 @@ export default function ForgotPasswordSuccess({ onBackToSignIn }: ForgotPassword
       {/* Back to Sign In Button */}
       <Button 
         onClick={onBackToSignIn}
-        className="w-full max-w-[326px] h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+        className="w-full max-w-[326px] h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
       >
         Back to Sign In
       </Button>

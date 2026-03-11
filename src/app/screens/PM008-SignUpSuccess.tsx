@@ -38,7 +38,7 @@ export default function SignUpSuccess({ onSetupProfile, onSkip }: SignUpSuccessP
       {/* Set Up Profile Button */}
       <Button 
         onClick={onSetupProfile}
-        className="w-full max-w-[326px] h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] mb-4"
+        className="w-full max-w-[326px] h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 mb-4"
       >
         Set Up Profile
       </Button>

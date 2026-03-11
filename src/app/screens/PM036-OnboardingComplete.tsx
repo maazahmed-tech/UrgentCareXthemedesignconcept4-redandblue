@@ -53,7 +53,7 @@ export default function OnboardingComplete({ onStartFindingCare }: OnboardingCom
               Profile Completion: 100%
             </p>
             <div className="w-full h-1 bg-[#E5E7EB] rounded-full overflow-hidden">
-              <div className="h-full bg-[#1E3A8A] rounded-full" style={{ width: '100%' }}></div>
+              <div className="h-full bg-gradient-to-r from-[#1E3A8A] to-[#d72638] rounded-full" style={{ width: '100%' }}></div>
             </div>
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function OnboardingComplete({ onStartFindingCare }: OnboardingCom
       <div className="bg-white border-t border-[#E5E7EB] p-4">
         <Button 
           onClick={onStartFindingCare}
-          className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+          className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
         >
           Start Finding Care
         </Button>

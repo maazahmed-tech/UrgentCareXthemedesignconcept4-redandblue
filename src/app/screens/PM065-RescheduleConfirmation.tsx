@@ -19,7 +19,7 @@ export default function RescheduleConfirmation({
   return (
     <div className="flex flex-col h-full bg-white">
       {/* Success Header */}
-      <div className="bg-[#1E3A8A] px-6 pt-12 pb-8">
+      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] px-6 pt-12 pb-8">
         <div className="text-center">
           <div className="inline-flex items-center justify-center w-20 h-20 bg-white rounded-full mb-4">
             <CheckCircle className="w-12 h-12 text-[#1E3A8A]" />
@@ -83,7 +83,7 @@ export default function RescheduleConfirmation({
 
           <Button 
             onClick={onGoHome}
-            className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+            className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
           >
             <Home className="w-5 h-5 mr-2" />
             Go to Dashboard

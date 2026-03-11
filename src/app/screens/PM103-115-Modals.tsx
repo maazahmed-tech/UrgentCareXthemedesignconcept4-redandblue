@@ -78,7 +78,7 @@ export function ConfirmationModal({
             className={`w-full h-[52px] rounded-xl ${
               variant === 'danger' 
                 ? 'bg-[#EF4444] hover:bg-[#DC2626]' 
-                : 'bg-[#1E3A8A] hover:bg-[#1E40AF]'
+                : 'bg-[#d72638] hover:bg-[#B91C2E]'
             } text-white`}
           >
             {confirmText}

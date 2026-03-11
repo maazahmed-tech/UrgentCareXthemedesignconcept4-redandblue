@@ -53,7 +53,7 @@ export default function AppointmentDetails({
   return (
     <div className="flex flex-col h-full bg-white">
       {/* Header */}
-      <div className="bg-[#1E3A8A] flex items-center px-4 py-4">
+      <div className="bg-gradient-to-r from-[#1E3A8A] to-[#d72638] flex items-center px-4 py-4">
         <button onClick={onBack} className="p-2">
           <ArrowLeft className="w-6 h-6 text-white" />
         </button>
@@ -90,16 +90,16 @@ export default function AppointmentDetails({
                 {appointment.specialty}
               </p>
               <div className={`inline-flex px-3 py-1 ${
-                appointment.status === 'confirmed' ? 'bg-[#1E3A8A]' :
-                appointment.status === 'pending' ? 'bg-[#1E3A8A]' :
+                appointment.status === 'confirmed' ? 'bg-[#d72638]' :
+                appointment.status === 'pending' ? 'bg-[#d72638]' :
                 appointment.status === 'cancelled' ? 'bg-[#EF4444]' :
-                'bg-[#1E3A8A]'
+                'bg-[#d72638]'
               }/10 rounded-full`}>
                 <p className={`text-sm font-medium ${
-                  appointment.status === 'confirmed' ? 'text-[#1E3A8A]' :
-                  appointment.status === 'pending' ? 'text-[#1E3A8A]' :
+                  appointment.status === 'confirmed' ? 'text-[#d72638]' :
+                  appointment.status === 'pending' ? 'text-[#d72638]' :
                   appointment.status === 'cancelled' ? 'text-[#EF4444]' :
-                  'text-[#1E3A8A]'
+                  'text-[#d72638]'
                 }`}>
                   {appointment.status === 'confirmed' ? 'Confirmed' :
                    appointment.status === 'pending' ? 'Pending Confirmation' :
@@ -165,7 +165,7 @@ export default function AppointmentDetails({
           {isCancelled && onRebook && (
             <Button
               onClick={onRebook}
-              className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] flex items-center justify-center gap-2"
+              className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 flex items-center justify-center gap-2"
             >
               <Calendar className="w-5 h-5" />
               Rebook Appointment
@@ -176,7 +176,7 @@ export default function AppointmentDetails({
           {!appointment.rosCompleted && !isCompleted && !isCancelled && onCompleteROS && (
             <Button
               onClick={onCompleteROS}
-              className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] flex items-center justify-center gap-2"
+              className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 flex items-center justify-center gap-2"
             >
               <ClipboardList className="w-5 h-5" />
               Complete {QUESTIONNAIRE_NAME}
@@ -187,7 +187,7 @@ export default function AppointmentDetails({
           {isConfirmed && onMarkComplete && (
             <Button
               onClick={onMarkComplete}
-              className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] flex items-center justify-center gap-2"
+              className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 flex items-center justify-center gap-2"
             >
               <CheckCircle className="w-5 h-5" />
               Mark as Complete
@@ -198,7 +198,7 @@ export default function AppointmentDetails({
           {isCompleted && onLeaveReview && (
             <Button
               onClick={onLeaveReview}
-              className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] flex items-center justify-center gap-2"
+              className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 flex items-center justify-center gap-2"
             >
               <MessageSquare className="w-5 h-5" />
               Leave a Review

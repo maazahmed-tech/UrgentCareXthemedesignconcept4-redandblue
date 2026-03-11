@@ -188,7 +188,7 @@ export default function SymptomCheckerChat({ onComplete, onBack }: SymptomChecke
                 <div
                   className={`rounded-2xl px-4 py-3 ${
                     message.sender === 'user'
-                      ? 'bg-[#1E3A8A] text-white rounded-tr-md'
+                      ? 'bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-tr-md'
                       : 'bg-white text-[#1F2937] rounded-tl-md border border-[#E5E7EB]'
                   }`}
                   style={message.sender === 'ai' ? { boxShadow: '0 1px 2px rgba(0,0,0,0.04)' } : {}}
@@ -259,7 +259,7 @@ export default function SymptomCheckerChat({ onComplete, onBack }: SymptomChecke
           <button
             onClick={() => handleSendMessage(inputText)}
             disabled={isRecording || !inputText.trim()}
-            className="w-[44px] h-[44px] bg-[#1E3A8A] rounded-xl flex items-center justify-center hover:bg-[#1E40AF] transition-colors disabled:opacity-30 disabled:cursor-not-allowed shrink-0"
+            className="w-[44px] h-[44px] bg-[#d72638] rounded-xl flex items-center justify-center hover:bg-[#B91C2E] transition-colors disabled:opacity-30 disabled:cursor-not-allowed shrink-0"
           >
             <Send className="w-5 h-5 text-white" />
           </button>

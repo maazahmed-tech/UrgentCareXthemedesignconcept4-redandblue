@@ -18,7 +18,7 @@ export default function SignUpEmail({ onContinue, onSignIn, onBack, onViewTerms,
   const isValid = email.length > 0 && email.includes('@');
 
   return (
-    <div className="flex flex-col h-full bg-[#1E3A8A]">
+    <div className="flex flex-col h-full bg-gradient-to-br from-[#1E3A8A] to-[#d72638]">
       {/* Header with Back Button */}
       <div className="flex items-center p-4">
         <button onClick={onBack} className="p-2">

@@ -60,7 +60,7 @@ export default function ROSIntro({ onStart, onSkip, onBack }: ROSIntroProps) {
           </Button>
           <Button 
             onClick={onStart}
-            className="flex-1 h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF]"
+            className="flex-1 h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90"
           >
             Continue
           </Button>

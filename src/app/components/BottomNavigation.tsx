@@ -97,7 +97,7 @@ export default function BottomNavigation({
           >
             {/* Active top bar */}
             {isActive && (
-              <div className="absolute -top-1.5 left-1/2 -translate-x-1/2 w-6 h-[3px] rounded-full bg-[#1E3A8A]" />
+              <div className="absolute -top-1.5 left-1/2 -translate-x-1/2 w-6 h-[3px] rounded-full bg-[#d72638]" />
             )}
             <div className="relative">
               <Icon active={isActive} />

@@ -59,7 +59,7 @@ export default function AppointmentReason({ providerName, onContinue, onBack }: 
                 onClick={() => setSelectedReason(reason)}
                 className={`w-full text-left p-4 rounded-xl transition-all ${
                   selectedReason === reason
-                    ? 'bg-[#1F2937] text-white'
+                    ? 'bg-[#d72638] text-white'
                     : 'bg-white border border-[#E5E7EB] text-[#1F2937] hover:border-[#1E3A8A]'
                 }`}
               >
@@ -101,7 +101,7 @@ export default function AppointmentReason({ providerName, onContinue, onBack }: 
         <Button 
           onClick={handleContinue}
           disabled={!selectedReason}
-          className="w-full h-[52px] bg-[#1E3A8A] text-white rounded-xl text-base font-medium hover:bg-[#1E40AF] disabled:opacity-50 disabled:cursor-not-allowed"
+          className="w-full h-[52px] bg-gradient-to-r from-[#1E3A8A] to-[#d72638] text-white rounded-xl text-base font-medium hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed"
         >
           Continue
         </Button>
